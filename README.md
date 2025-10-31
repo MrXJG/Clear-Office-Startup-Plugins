@@ -41,7 +41,7 @@ Runtime Error '53': File not found
 ### 1. 下载脚本
 
 ```bash
-curl -O https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Clear-Office-Startup-Plugins.sh
+curl -O https://raw.githubusercontent.com/MrXJG/Clear-Office-Startup-Plugins/main/Clear-Office-Startup-Plugins.sh
 ```
 
 ### 2. 赋予执行权限
@@ -171,10 +171,11 @@ MIT License
 
 ## 📧 联系方式
 
-如有问题或建议，请通过 GitHub Issues 联系。
+如有问题或建议，请通过 [GitHub Issues](https://github.com/MrXJG/Clear-Office-Startup-Plugins/issues) 联系。
 
 ## 🔗 相关资源
 
+- [GitHub 仓库](https://github.com/MrXJG/Clear-Office-Startup-Plugins)
 - [Microsoft Office for Mac 官方支持](https://support.microsoft.com/office)
 - [Office 运行时错误故障排除](https://support.microsoft.com/zh-cn/office)
 
